@@ -1,0 +1,107 @@
+org,org_type,state,family,sources
+"Virginia Tech - ARCOL (Agile Robots for Control, Optimization, and Learning)",university lab,VA,A1,https://arcol.me.vt.edu/equipment.html
+University of Washington - Robot Learning Lab (Byron Boots),university lab,WA,A1,https://robotlearning.cs.washington.edu/robots/
+University of Washington - Robot Learning Lab (Byron Boots),university lab,WA,Go1,https://robotlearning.cs.washington.edu/robots/
+University of Florida - MAE Autonomy Park,university lab,FL,B1,https://mae.ufl.edu/research/facilities/autonomy-park/
+University of Florida - MAE Autonomy Park,university lab,FL,Go1,https://mae.ufl.edu/research/facilities/autonomy-park/
+University of Delaware - HORC Lab (Human-Oriented Robotics and Control),university lab,DE,Go1,https://sites.udel.edu/horclab/facilities-equipment/
+Georgia Tech - Lunar Lab (Lu Gan),university lab,GA,Go1,https://sites.gatech.edu/lunarlab/robots/ | https://arxiv.org/abs/2512.00727
+University of Colorado Boulder - Correll Lab (Nikolaus Correll),university lab,CO,Go1,https://www.colorado.edu/lab/correll/2024/07/05/testing-field-capabilities-unitree-go-1 | https://arxiv.org/abs/2603.08961
+"Georgia Tech - LIDAR Lab (Laboratory for Intelligent Decision and Autonomous Robots, Ye Zhao)",university lab,GA,A1,https://lab-idar.gatech.edu/fast-and-robust-perception-informed-quadrupedal-navigation/ | https://arxiv.org/abs/2610.10748
+University of Louisville - Jean Chagas Vaz lab (ECE),university lab,KY,Go1,https://arxiv.org/abs/2607.18135
+Syracuse University - DLAR Lab,university lab,NY,A1,https://dlarlab.syr.edu/research/creating-locomotion-controllers-for-legged-robots/
+Syracuse University - DLAR Lab,university lab,NY,Aliengo,https://dlarlab.syr.edu/research/creating-locomotion-controllers-for-legged-robots/
+Northwestern University - Master of Science in Robotics program,university lab,IL,Go1,https://www.mccormick.northwestern.edu/robotics/inside-our-program/stories/2025/robotic-swarms-in-action.html
+Tennessee State University - SMART Center,university lab,TN,Go1,https://pinchnews.com/tennessee-state-university-showcases-leadership-in-robotics-and-ai/
+Caltech - AMBER Lab (Aaron Ames),university lab,CA,A1,https://arxiv.org/abs/2608.03116 | https://arxiv.org/abs/2210.10304
+University of Colorado Boulder - CAIRO Lab (Bradley Hayes),university lab,CO,Go1,https://arxiv.org/abs/2605.30506
+Princeton University - Dhruv Shah lab,university lab,NJ,Go1,https://arxiv.org/abs/2606.25206
+Penn State - Donald Ebeigbe lab,university lab,PA,Go1,https://arxiv.org/abs/2607.12370
+NYU - Control/Robotics Research Lab (Farshad Khorrami),university lab,NY,B1,https://arxiv.org/abs/2403.18206
+USC - Robotic Embedded Systems Lab (Gaurav Sukhatme),university lab,CA,A1,https://arxiv.org/abs/2011.04217
+University of Rochester - Jiebo Luo lab,university lab,NY,Go1,https://arxiv.org/abs/2605.27582
+UC Berkeley - Jitendra Malik group,university lab,CA,A1,https://arxiv.org/abs/2107.04034
+Binghamton University - Tan Chen lab,university lab,NY,Go1,https://arxiv.org/abs/2611.26146
+Allen Institute for AI (AI2) - PRIOR team,research institute,WA,Go1,https://arxiv.org/abs/2412.14401
+Johns Hopkins University - Liang Wu lab,university lab,MD,Go1,https://arxiv.org/abs/2609.20035
+Worcester Polytechnic Institute - Mahdi Agheli lab,university lab,MA,Go1,https://arxiv.org/abs/2611.06649
+USC - Dynamic Robotics and Control Lab (Quan Nguyen),university lab,CA,A1,https://arxiv.org/abs/2505.19054 | https://arxiv.org/abs/2103.06484 | https://par.nsf.gov/servlets/purl/10534277
+USC - Dynamic Robotics and Control Lab (Quan Nguyen),university lab,CA,Aliengo,https://arxiv.org/abs/2505.19054 | https://arxiv.org/abs/2103.06484 | https://par.nsf.gov/servlets/purl/10534277
+Georgia Tech - Sehoon Ha lab,university lab,GA,A1,https://arxiv.org/abs/2212.08954
+UC Berkeley - RAIL (Sergey Levine),university lab,CA,A1,https://arxiv.org/abs/2304.09834
+UC Santa Cruz - Steve McGuire lab (HARE Lab),university lab,CA,B1,https://arxiv.org/abs/2610.10601
+Google Research / DeepMind robotics (Wenhao Yu et al.),company,CA,A1,https://arxiv.org/abs/2203.02638
+Texas A&M University - SMART Robotics Lab (Isuru Godage),university lab,TX,Go1,https://par.nsf.gov/servlets/purl/10633672
+"Rutgers University - Abdeslam Boularias lab (with Bekris, Yu)",university lab,NJ,Go1,https://par.nsf.gov/servlets/purl/10631616
+Carnegie Mellon University - Deepak Pathak lab,university lab,PA,A1,https://arxiv.org/abs/2112.02094 | https://arxiv.org/abs/2303.11330
+Carnegie Mellon University - Deepak Pathak lab,university lab,PA,Go1,https://arxiv.org/abs/2112.02094 | https://arxiv.org/abs/2303.11330
+Mississippi State University - Isaac L. Howard lab,university lab,MS,Go1,https://arxiv.org/abs/2308.10343
+Carnegie Mellon University - Matthew Johnson-Roberson lab,university lab,PA,Aliengo,https://arxiv.org/abs/2309.10298 | https://arxiv.org/abs/2403.10814
+Carnegie Mellon University - Matthew Johnson-Roberson lab,university lab,PA,Go1,https://arxiv.org/abs/2309.10298 | https://arxiv.org/abs/2403.10814
+San Diego State University - Reza Akhavian lab,university lab,CA,Go1,https://arxiv.org/abs/2511.11967
+Carnegie Mellon University - Alexander Hauptmann group (LTI),university lab,PA,Go1,https://arxiv.org/abs/2406.19236
+Stanford University - IRIS Lab (Chelsea Finn),university lab,CA,Go1,https://arxiv.org/abs/2410.00231 | https://arxiv.org/abs/2407.02666
+University of Maryland - GAMMA Lab (Dinesh Manocha),university lab,MD,Go1,https://arxiv.org/abs/2603.14156 | https://arxiv.org/abs/2505.18418
+Georgia Tech - Frank Dellaert lab (BORG),university lab,GA,A1,https://arxiv.org/abs/2211.14432
+UIUC - Girish Chowdhary lab (Field Robotics / DASLAB),university lab,IL,Go1,https://arxiv.org/abs/2606.19633
+UC Berkeley - ICON Lab (Negar Mehr),university lab,CA,Go1,https://arxiv.org/abs/2509.14380
+UT Austin - Learning Agents Research Group (Peter Stone),university lab,TX,Go1,https://arxiv.org/abs/2403.03848
+UC Berkeley - Robot Learning Lab (Pieter Abbeel),university lab,CA,A1,https://arxiv.org/abs/2408.06316 | https://arxiv.org/abs/2206.14176
+Binghamton University - Shiqi Zhang lab,university lab,NY,A1,https://arxiv.org/abs/2107.10969 | https://arxiv.org/abs/2603.12574
+Northwestern University - Todd Murphey lab,university lab,IL,Go1,https://arxiv.org/abs/2403.01537
+UC Berkeley - Trevor Darrell group (BAIR),university lab,CA,A1,https://arxiv.org/abs/2404.09991
+Clemson University - Umesh Vaidya lab,university lab,SC,Go1,https://arxiv.org/abs/2312.09173
+Carnegie Mellon University - Yaqi Xie lab,university lab,PA,Go1,https://arxiv.org/abs/2603.00905
+Carnegie Mellon University - Robotic Exploration Lab (Zachary Manchester; now MIT),university lab,PA,A1,https://arxiv.org/abs/2409.10469 | https://arxiv.org/abs/2509.17884 | https://arxiv.org/abs/2503.04613
+Carnegie Mellon University - Robotic Exploration Lab (Zachary Manchester; now MIT),university lab,PA,Go1,https://arxiv.org/abs/2409.10469 | https://arxiv.org/abs/2509.17884 | https://arxiv.org/abs/2503.04613
+Carnegie Mellon University - Safe AI Lab (Ding Zhao),university lab,PA,Go1,https://arxiv.org/abs/2411.07104
+Purdue University - Ahmed Qureshi lab (CORAL),university lab,IN,B1,https://arxiv.org/abs/2510.01519
+Meta AI / FAIR robotics (Akshara Rai et al.),company,CA,A1,https://arxiv.org/abs/2109.13362
+UT Austin - CLeAR Lab (David Fridovich-Keil),university lab,TX,Go1,https://arxiv.org/abs/2307.08168 | https://arxiv.org/abs/2603.15759
+University at Buffalo - DRONES Lab (Karthik Dantu),university lab,NY,Go1,https://arxiv.org/abs/2605.00261 | https://arxiv.org/abs/2604.14344
+MIT - SPARK Lab (Luca Carlone),university lab,MA,A1,https://arxiv.org/abs/2305.07154 | https://arxiv.org/abs/2308.06351
+"Wayne State University - Yanbing Mao lab (with UIUC, Lui Sha)",university lab,MI,A1,https://arxiv.org/abs/2511.00112
+UT Austin - Human Centered Robotics Lab (Luis Sentis),university lab,TX,A1,https://arxiv.org/abs/2107.12715
+UC Berkeley - Mechanical Systems Control Lab (Masayoshi Tomizuka),university lab,CA,Go1,https://arxiv.org/abs/2403.20001 | https://arxiv.org/abs/2611.05507
+"University of Notre Dame - Patrick Wensing lab (Robotics, Optimization & Assistive Mobility)",university lab,IN,A1,https://arxiv.org/abs/2209.14138
+MIT CSAIL - Phillip Isola lab,university lab,MA,Go1,https://arxiv.org/abs/2411.00083
+University of Illinois Chicago - Pranav Bhounsule lab,university lab,IL,Go1,https://arxiv.org/abs/2508.08259
+MIT - Improbable AI Lab (Pulkit Agrawal),university lab,MA,Go1,https://arxiv.org/abs/2212.03238 | https://arxiv.org/abs/2304.01159 | https://arxiv.org/abs/2509.04441
+Purdue University - Shaoshuai Mou lab,university lab,IN,Go1,https://arxiv.org/abs/2603.05385
+Stanford University - Somil Bansal lab (SAIL),university lab,CA,Go1,https://arxiv.org/abs/2609.17430
+Caltech - ARCL / CAST (Soon-Jo Chung),university lab,CA,Go1,https://arxiv.org/abs/2603.19632 | https://arxiv.org/abs/2610.37974
+UW-Madison - Xiaobin Xiong lab,university lab,WI,Go1,https://arxiv.org/abs/2405.20567 | https://arxiv.org/abs/2411.12047
+UT Austin - Robot Perception and Learning Lab (Yuke Zhu),university lab,TX,A1,https://arxiv.org/abs/2209.09233
+Princeton University - IRoM Lab (Anirudha Majumdar),university lab,NJ,Go1,https://arxiv.org/abs/2306.08776 | https://arxiv.org/abs/2403.08185
+NYU - AI4CE Lab (Chen Feng),university lab,NY,Go1,https://arxiv.org/abs/2411.17820
+"University of Pennsylvania - Perception, Action & Learning Lab (Dinesh Jayaraman)",university lab,PA,Go1,https://arxiv.org/abs/2511.00917 | https://arxiv.org/abs/2406.01967
+NYU - Grace Lindsay lab,university lab,NY,A1,https://arxiv.org/abs/2410.07174
+University at Buffalo - Jinjun Xiong lab,university lab,NY,Go1,https://arxiv.org/abs/2405.00750
+Northeastern University - RIVeR Lab (Taşkın Padır),university lab,MA,Go1,https://arxiv.org/abs/2411.03481 | https://arxiv.org/abs/2509.19105
+UMass Amherst - Human-Centered Robotics Lab (Hao Zhang),university lab,MA,Go1,https://arxiv.org/abs/2412.08644
+DEVCOM Army Research Laboratory (contracting office W6QK ACC-APG Adelphi),military,MD,Go1,https://www.usaspending.gov/award/CONT_AWD_W911QX23P0188_9700_-NONE-_-NONE-
+USDA Agricultural Research Service - Grape Genetics Research Unit,government,NY,B1,https://www.usaspending.gov/award/CONT_AWD_12305B22P0181_12H2_-NONE-_-NONE- | https://sam.gov/opp/ed25d7861bdc43e2b10d266259b25d33/view
+USDA Agricultural Research Service - Genetic Improvement of Fruits and Vegetables Lab,government,MD,Go1,https://www.usaspending.gov/award/CONT_AWD_12305B23P0257_12H2_-NONE-_-NONE- | https://sam.gov/opp/5426b2aeca3a4802ba5a2bbc70890556/view
+Drones Plus,reseller,TX,Go1,https://www.einpresswire.com/article/663875690/drones-plus-and-unitree-forge-exclusive-partnership-to-distribute-robotic-solutions-across-north-america
+Parsons USD 503 (Parsons High School),education K-12,KS,Go1,https://www.usd503.org/article/1233414 | https://www.usd503.org/article/1176733
+Mansfield ISD (Ben Barber Innovation Academy),education K-12,TX,Go1,https://www.mansfieldisd.org/news-events/newsroom/news-content/~board/district-news/post/robot-dog-fetches-new-students-for-robotics-ii-class | https://www.focusdailynews.com/mansfield-isd-stem-program-has-gone-to-the-dogs/
+Germantown Municipal School District (Houston High School),education K-12,TN,Go1,https://www.gmsdk12.org/p/~board/hhs-academics/post/meet-the-mustang-quadrupeds-houston-high-adds-a-new-robot-dog-to-the-pack
+St. Mary's Academy,education K-12,GA,Go1,https://droneblocks.io/educator-spotlight-dr-brent-hollers-from-fayetteville-georgia/
+BetaBox Learning,education K-12,NC,Go1,https://droneblocks.io/droneblocks-spotlight-betabox-unitree-robot-dog-go1/
+Northridge Local Schools (Northridge High School),education K-12,OH,Go1,https://droneblocks.io/2023-educator-spotlight-joe-miller-northridge-unitree-go1/
+Luther Jackson Middle School (Fairfax County Public Schools),education K-12,VA,Go1,http://web.archive.org/web/20250522221642/https://jacksonjournal.news/58783/world/ljms-is-getting-its-very-own-robot/
+Heartland Community College,education K-12,IL,Go1,https://www.govtech.com/education/k-12/robot-enhances-career-education-at-illinois-college
+Passaic County Technical-Vocational Schools,education K-12,NJ,B1,https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4890/Pctvs/76b9d4de-4856-415f-a7c7-cc77b74ed4d0/Bid_Document.pdf?disposition=inline | https://www.pctvs.org/documents/district/bids/past-bids/22/23/22/23-21:-unitree-quadruped-robot-federal-funds/685700 | https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4890/Pctvs/69c6ee88-5203-4cf5-8525-32d3c9248d95/Bid_Submission.pdf?disposition=inline
+South Texas ISD (Science Academy and World Scholars),education K-12,TX,Go1,https://www.elmanana.com/texas/edinburg/en-practicas-tecnologicas-ayuda-gizmo-a-alumnos/5797592
+Oregon Trail School District (Sandy High School),education K-12,OR,Go1,https://www.parentsquare.com/feeds/53731486
+DEPCO LLC,reseller,KS,Go1,https://www.usd503.org/article/1233414
+Stokes Robotics / Stokes Educational Services,integrator,MO,B1,https://stokesrobotics.com/industry/educational-robots/ | https://ceocfointerviews.com/stokesrobotics23.html | https://columbustimes.com/story/875/columbus-tech-buys-3-humanoid-robots-at-32900-each-and-a-robot-dog-in-a-1569
+Stokes Robotics / Stokes Educational Services,integrator,MO,Go1,https://stokesrobotics.com/industry/educational-robots/ | https://ceocfointerviews.com/stokesrobotics23.html | https://columbustimes.com/story/875/columbus-tech-buys-3-humanoid-robots-at-32900-each-and-a-robot-dog-in-a-1569
+DroneBlocks,integrator,TX,Go1,https://droneblocks.io/program/robots/ | https://droneblocks.io/product/go2-edu-quadruped-robot/
+Allegheny Educational Systems,reseller,PA,B1,https://alleghenyedusys.com/product/ses-quadruped-robots | https://civiciq.com/public-contract/passaic-county-community-college-nj-allegheny-educational-systems-inc-equipment-2026-10-13 | https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4890/Pctvs/69c6ee88-5203-4cf5-8525-32d3c9248d95/Bid_Submission.pdf?disposition=inline
+Allegheny Educational Systems,reseller,PA,Go1,https://alleghenyedusys.com/product/ses-quadruped-robots | https://civiciq.com/public-contract/passaic-county-community-college-nj-allegheny-educational-systems-inc-equipment-2026-10-13 | https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4890/Pctvs/69c6ee88-5203-4cf5-8525-32d3c9248d95/Bid_Submission.pdf?disposition=inline
+Technical Training Aids (TTA),reseller,AL,Go1,https://ttaweb.com/manufacturer/stokes-education/ | https://columbustimes.com/story/875/columbus-tech-buys-3-humanoid-robots-at-32900-each-and-a-robot-dog-in-a-1569
+Technical Laboratory Systems Inc (X-Cal),reseller,TX,Aliengo,http://www.x-cal.us/products/go1-line
+Technical Laboratory Systems Inc (X-Cal),reseller,TX,Go1,http://www.x-cal.us/products/go1-line
+GenPac,integrator,OR,Go1,https://www.parentsquare.com/feeds/53731486
+Foxglove,startup,CA,Go1,https://www.linkedin.com/posts/adrianmacneil_i-am-looking-for-a-robotics-contractor-activity-7232880792190775296-K7L2
