@@ -1,0 +1,11 @@
+model,metric,irene_chart,census (data/models.csv),why,changes_controlled_status
+LimX Dynamics W1,speed,meets (optional 10 m/s package),clear (standard 5.98 m/s = 21.5 km/h vs 25 km/h wheel-legged line),Only the optional high-speed package crosses; model appears discontinued,yes: chart counts W1 as meeting a line; census does not
+Unitree B2,weight,below (weight excludes payload),trips (60 kg + 40 kg rated walking load),Rule tests weight at rated load incl. battery,no (B2 trips several other lines)
+AgiBot D1 MaxPro,weight,below (weight excludes payload),trips (with rated payload),Rule tests weight at rated load incl. battery,no
+DEEP Robotics X50,weight,below (weight excludes payload),trips (with rated payload),Rule tests weight at rated load incl. battery,no
+Unitree B2-W,jump,not published,trips (manual: 0.5-1.2 m vs 100 cm),B2-W user manual lists jump,no
+Unitree As2 X / EDU,climb,below (spec table),trips ("50cm vertical platform" on Unitree page),Census uses the marketing line; chart uses the spec table (more conservative),no (As2 X trips temperature and range)
+AgiBot D1 Max,speed,meets (8 m/s launch press report),clear (6 m/s in AgiBot spec table),Maker spec table preferred over press report,no (D1 Max trips other lines)
+Unitree Go2 (all versions),temperature,not published,clear (manual: 5-35 C),Unitree manual gives operating range; web spec page does not,no
+Unitree Go2-W,temperature,not published,clear (manual: 5-35 C),Same as Go2,no
+(all quadrupeds),radio,not published,clear,"Census codes ""no dedicated radio/satellite link found"" as clear under the base reading; chart codes it as not published. Same substance, different labels",no

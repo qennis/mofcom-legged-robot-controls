@@ -38,3 +38,19 @@ Raw pulls from US Census and UN Comtrade APIs (fetch them yourself), copies of p
 ## License
 
 Data: CC BY 4.0. Code: MIT. Please cite ChinaTalk.
+
+## Irene Zhang's charts (`irene_charts/`)
+
+Code and data behind the three charts in the China-side section of ChinaTalk's article, by Irene Zhang (ChinaTalk), shared for this repository:
+
+| File | What it is |
+|---|---|
+| `threshold_venn.html` | The threshold summary graphic (footed vs wheel-legged), static HTML/SVG; thresholds from Announcement No. 63. The two robot photos it references are not included (Spot: Daderot/Wikimedia Commons, CC0; B2-W: Unitree). |
+| `matrix.py` + `specs_published_24_models.csv` | "Specs published" chart (12 quadrupeds, 12 humanoids): listed / not listed for each of the 7 metrics, with notes and source URLs. |
+| `quads.py` + `quads_22_models.csv` | "Most new quadrupeds meet MOFCOM thresholds" (22 models): meets / below / not published per metric, published figures, launch year and source URLs. |
+| `shot.py` | Renders the HTML charts to PNG (needs Playwright). |
+| `reconciliation_vs_census.csv` | Where these charts and our census (`data/models.csv`) read a spec differently, and why. |
+
+Notes from Irene: sources are per model, not per value. The scripts were recovered from the session the charts were made in, with later edits re-applied; re-rendered output matches the published charts. Launch year has no source for AgiBot D1 MaxPro (2026 inferred from its manual's date) and none was found for Unitree B2-Ex. The 22-model chart measures weight without payload; the rule tests weight at rated load, so B2, D1 MaxPro and X50 also meet the weight line on the rule's test (no change to their status).
+
+Only one difference changes a controlled/not-controlled call: the LimX W1 meets the 25 km/h wheel-legged speed line only in its optional high-speed package.

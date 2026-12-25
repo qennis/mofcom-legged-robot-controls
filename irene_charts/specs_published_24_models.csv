@@ -1,0 +1,25 @@
+model,class,weight_listed,temperature_listed,radio_listed,speed_listed,range_listed,jump_listed,climb_listed,weight_figure,temperature_figure,radio_figure,speed_figure,range_figure,jump_figure,climb_figure,notes,source_url
+Unitree B2,quadruped,1,1,0,1,1,1,1,,,,,,,,"Speed figure is for special configurations and is limited for safety. Walking load >40 kg, so loaded weight could pass 80 kg depending on how 'rated load' is read.",https://www.unitree.com/b2
+Unitree A2,quadruped,1,1,0,1,1,0,1,,,,,,,,Continuous walking load ~25 kg.,https://www.unitree.com/A2
+Unitree B2-W,quadruped,1,1,0,1,1,0,1,,,,,,,,Wheel-legged lines apply. Some resellers list 75 kg; Unitree's page says ~85 kg.,https://www.unitree.com/mobile/b2-w
+DEEP Robotics Lynx M20S,quadruped,1,1,0,1,1,0,1,,,,,,,,Speed is a lab-tested max. The RF video link is a dedicated radio link and may count as 电台.,https://deeprobotics.cn/en/index/lynx.html
+DEEP Robotics Lynx M20 Pro,quadruped,1,1,0,1,1,0,1,,,,,,,,Wheel-legged lines apply. The RF video link may count as 电台.,https://deeprobotics.cn/en/index/lynx.html
+Unitree As2 X / EDU,quadruped,1,1,0,1,1,0,1,,,,,,,,"Marketing copy says the As2 line climbs 50 cm platforms, but the spec table doesn't assign that to a variant. 4G is off by default.",https://unitree.com/As2
+Unitree As2 PRO,quadruped,1,1,0,1,1,0,1,,,,,,,,"Same 50 cm platform claim as As2 X / EDU, unassigned to a variant.",https://unitree.com/As2
+AgiBot D1 MaxPro,quadruped,1,1,0,1,1,0,1,,,,,,,,"Source switched to AgiBot's own product manual: 68 ± 1 kg, −20 to 55°C, 3 m/s lab max (software-limited to 2 m/s), 21 km unloaded range, 30 cm stairs. A reseller datasheet gave 64 kg and only a 13.5 km loaded range.",https://www.agibot.com.cn/file/ueditor/php/upload/file/20260825/1787629376899776.pdf
+DEEP Robotics X30,quadruped,1,1,0,1,1,0,1,,,,,,,,"Range and step figures are open-ended, so they can't show whether the 15 km and 30 cm lines are met. User manual: 4.95 m/s in an extreme test; lists Wi-Fi.",https://deeprobotics.cn/en/index/x30.html
+AgiBot D1 Ultra,quadruped,1,1,0,1,0,0,1,,,,,,,,,https://www.agibot.com/file/ueditor/php/upload/file/20260825/1787637425866968.pdf
+Unitree Go2 X / EDU,quadruped,1,0,0,1,0,0,1,,,,,,,,,https://www.unitree.com/go2
+Unitree Go2 PRO,quadruped,1,0,0,1,0,0,1,,,,,,,,,https://www.unitree.com/go2
+AgiBot A2 Ultra,humanoid,1,1,0,1,0,0,1,~69 kg,0–40°C,,max 1.2 m/s (product page),,,20 mm,"radio: (Wi-Fi, cellular/5G); range: (~1.5 h walking)",https://agibot.com/products/A2_Ultra ; https://open.agibot.com/docs/en/aimdk/a2/v1_3/dev_guide/01-a2_overview
+AgiBot X2,humanoid,1,1,0,1,0,0,0,~33–39 kg,−10–40°C,,1.8 m/s max,,,,"radio: (Wi-Fi, BT, 4G/5G); range: (~2 h)",https://x2-aimdk.agibot.com/en/latest/about_agibot_X2/robot_specifications.html
+UBTech Walker S2,humanoid,1,1,0,0,0,0,0,70 kg (no hands),0–40°C,,,,,,radio: (Wi-Fi); range: (2.5 h); UBTech PDFs on a third-party domain,https://a.storyblok.com/f/298593/x/3ca9617eee/walker-s2-product-manual1011.pdf ; https://a.storyblok.com/f/298593/x/1329253096/ubtech-walker-s2-sdk-secondary-development-document-external.pdf
+Unitree H1,humanoid,1,0,0,1,0,0,0,~47 kg,,,3.3 m/s (~12 km/h),,,,speed assigned to this model from the page's table layout,https://unitree.com/h1
+Unitree H1-2,humanoid,1,0,0,1,0,0,0,~70 kg,,,<2 m/s,,,,speed assigned to this model from the page's table layout,https://unitree.com/h1
+AgiBot A2-Max,humanoid,1,0,0,1,0,0,0,85 kg,,,1 m/s walking,,,,"range: (2 h); listed as ""coming soon""; product page could not be loaded directly, figures from AgiBot site text",https://www.agibot.com/products/A2_Max
+EngineAI T800,humanoid,1,0,0,1,0,0,0,75–85 kg,,,≥2 m/s “hardware supported”,,,,"radio: (Wi-Fi, BT; 5G on MAX); range: (3–5 h)",https://en.engineai.com.cn/product-t800
+Fourier GR-3,humanoid,1,0,0,1,0,0,0,~71 kg,,,6.1 km/h walking,,,,radio: (Ethernet only); range: (~3 h),https://support.fftai.com/en/docs/GR-X-Humanoid-Robot/GR3/GR-3_Introduction/
+LimX Oli,humanoid,1,0,0,1,0,0,0,≤55 kg,,,5 km/h,,,,"radio: (Wi-Fi, BT, 5G); range: (~1.5 h)",https://limxdynamics.com/en/oli/spec
+Unitree G1,humanoid,1,0,0,0,0,0,0,~35 kg,,,,,,,"radio: (Wi-Fi, BT); range: (~2 h battery)",https://www.unitree.com/g1
+Unitree H2,humanoid,1,0,0,0,0,0,0,~70 kg,,,,,,,"radio: (Wi-Fi, BT); range: (~3 h)",https://www.unitree.com/H2
+Unitree R1,humanoid,1,0,0,0,0,0,0,~27–29 kg,,,,,,,"radio: (Wi-Fi, BT); range: (~1 h)",https://www.unitree.com/R1
